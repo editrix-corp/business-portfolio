@@ -22,7 +22,7 @@ test("sound toggle unmutes the showreel", async ({ page }) => {
 
 test("every work card is present and opens a lightbox with its metadata", async ({ page }) => {
   const cards = page.locator("#work article");
-  await expect(cards).toHaveCount(8);
+  await expect(cards).toHaveCount(10);
 
   await cards.first().locator("button").first().click();
   const dialog = page.locator("dialog");

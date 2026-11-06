@@ -1,6 +1,6 @@
 # Editrix Corp — portfolio
 
-Single-page portfolio for a video editing team. Seven work cards play their
+Single-page portfolio for a video editing team. Ten work cards play their
 clips inline (hover on pointer devices, in-view on touch) and open into a
 lightbox with the approach, role and tools. Liquid motion throughout: inertial
 scroll, scroll-velocity drag, gooey background blobs, magnetic buttons and a
@@ -101,7 +101,7 @@ headers applied and checked for CSP violations and for successful hydration.
 
 ## SEO
 
-- `VideoObject` JSON-LD for all eight videos (name, description, thumbnailUrl,
+- `VideoObject` JSON-LD for every video (name, description, thumbnailUrl,
   uploadDate, duration, contentUrl) plus a `ProfessionalService` node linking
   them to the studio, its contact details and its Instagram.
 - Open Graph and Twitter card with a generated 1200×630 image.

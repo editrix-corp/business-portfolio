@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { navLinks, profile } from "@/lib/site";
 import { Magnetic } from "@/components/motion/Magnetic";
+import { asset } from "@/lib/work";
 
 export function SiteNav() {
   const sentinel = useRef<HTMLDivElement>(null);
@@ -33,12 +34,15 @@ export function SiteNav() {
           aria-label="Main navigation"
           className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6"
         >
-          <a
-            href="#top"
-            className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink"
-          >
-            {profile.brand}
-            <span className="pl-2 text-muted">— {profile.role}</span>
+          <a href="#top" className="flex items-center">
+            {/* eslint-disable-next-line @next/next/no-img-element -- static export, no image optimizer */}
+            <img
+              src={asset("/brand/editrix-logo.png")}
+              alt={profile.brand}
+              width={702}
+              height={210}
+              className="h-10 w-auto"
+            />
           </a>
 
           <ul className="hidden items-center gap-8 md:flex">
