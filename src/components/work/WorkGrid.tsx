@@ -8,8 +8,8 @@ import { ArrowUpRightIcon } from "@/components/ui/icons";
 import { WorkCard } from "./WorkCard";
 import { WorkLightbox } from "./WorkLightbox";
 
-/** The bento is laid out with the availability card under this cut; later cuts form their own rows. */
-const AVAILABILITY_AFTER = "ironwork";
+/** The availability card closes the last row of wide cuts. */
+const AVAILABILITY_AFTER = "offline";
 
 export function WorkGrid() {
   const [active, setActive] = useState<Work | null>(null);
@@ -38,7 +38,7 @@ export function WorkGrid() {
 
 function AvailabilityCard() {
   return (
-    <Reveal delay={90} className="order-8 col-span-1 h-full lg:order-none lg:col-span-7 lg:row-span-3">
+    <Reveal delay={90} className="order-7 col-span-2 h-full lg:order-none lg:col-span-6 lg:row-span-4">
       <a
         href="#contact"
         className="lift flex h-full flex-col justify-between rounded-xl border border-rule bg-bone p-5 sm:p-7 md:p-9"
